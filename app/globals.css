@@ -1,27 +1,66 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: 0 0% 100%;
+  --foreground: 0 0% 25%;
+  --card: 0 0% 98%;
+  --card-foreground: 0 0% 25%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 25%;
+  --primary: 0 0% 25%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 95%;
+  --secondary-foreground: 0 0% 25%;
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 45%;
+  --accent: 280 15% 65%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 25 20% 55%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 90%;
+  --input: 0 0% 100%;
+  --ring: 280 15% 65%;
+  --chart-1: 220 15% 55%;
+  --chart-2: 160 12% 45%;
+  --chart-3: 280 15% 65%;
+  --chart-4: 25 18% 60%;
+  --chart-5: 140 15% 50%;
+  --radius: 0.5rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.dark {
+  --background: 0 0% 14.5%;
+  --foreground: 0 0% 98.5%;
+  --card: 0 0% 14.5%;
+  --card-foreground: 0 0% 98.5%;
+  --popover: 0 0% 14.5%;
+  --popover-foreground: 0 0% 98.5%;
+  --primary: 0 0% 98.5%;
+  --primary-foreground: 0 0% 20.5%;
+  --secondary: 0 0% 26.9%;
+  --secondary-foreground: 0 0% 98.5%;
+  --muted: 0 0% 26.9%;
+  --muted-foreground: 0 0% 70.8%;
+  --accent: 0 0% 26.9%;
+  --accent-foreground: 0 0% 98.5%;
+  --destructive: 25.7 14.1% 39.6%;
+  --destructive-foreground: 25.3 23.7% 63.7%;
+  --border: 0 0% 26.9%;
+  --input: 0 0% 26.9%;
+  --ring: 0 0% 43.9%;
+  --chart-1: 264.4 24.3% 48.8%;
+  --chart-2: 162.5 17% 69.6%;
+  --chart-3: 70.1 18.8% 76.9%;
+  --chart-4: 303.9 26.5% 62.7%;
+  --chart-5: 16.4 24.6% 64.5%;
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
   }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
   }
 }
